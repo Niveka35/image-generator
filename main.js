@@ -1,6 +1,6 @@
 const input=document.getElementById('input');
 const submit=document.getElementById('submit');
-const output=document.getElementById('results');
+const outpt=document.getElementById('results');
 const showmorebtn=document.getElementById('showmorebtn');
 const accesskey="KsM98mPhS4gHx_gjN-vYKZ7hHikyHyOUJxol1sfJy20";
 let page=1;
@@ -17,7 +17,7 @@ async function search(){
     anchor.href=result.links.html;
     anchor.target="_blank";
     anchor.appendChild(img);
-    output.appendChild(anchor);
+    outpt.appendChild(anchor);
     showmorebtn.style.display="block";
 })};
 
