@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:wheat;
+    color: #333;
+    
+}
+h1{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    color: #7b084d;
+    box-shadow: 5px 5px 5px black;
+    background-color:wheat;}
+
+    form{
+    width:100%;
+    display: block;
+    text-align: center;
+    }
+    #input,#submit{
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    }
+    #input{
+        width: 60%;}
+
+    #submit{cursor:pointer;
+        color: black;
+        font-weight: bold;}
+    #submit:hover{background-color: #db6064;}
+       
+    #showmorebtn{
+        background-color: #ee4147;
+        color:black;
+        cursor: pointer;
+        padding: 6px;
+        border-radius: 5px;
+        border:none;
+        display:none;
+        justify-self: center;
+        font-weight: bold;
+    }
+    img{
+        object-fit: cover;
+        width:250px;
+        height:250px;
+        border-radius: 5px;
+        border-color: #333;
+        box-shadow: 2px 2px 2px black;
+
+    }
+ #results{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-gap: 5px;
+    width:75%;
+    margin: 15px auto;
+ }
